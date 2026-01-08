@@ -1,0 +1,26 @@
+[project]
+name = "grld"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium>=1.2.3",
+    "numpy>=2.4.0",
+    "stable-baselines3>=2.7.1",
+    "tqdm>=4.67.1",
+]
+
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["grld*"]
+exclude = ["references*", "tests*"]
